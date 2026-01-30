@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Wanderlust</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Inter&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌍 Wanderlust</h1>
+  <nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#holidays">Holidays</a>
+    <a href="#events">Events</a>
+    <a href="#weather">Weather</a>
+    <a href="#plans">My Plans</a>
+    <a href="#currency">Currency</a>
+  </nav>
+</header>
+
+<main>
+  <section id="dashboard" class="view">
+    <h2>Dashboard</h2>
+    <div class="card">
+      <select id="country">
+        <option>Egypt</option>
+        <option>France</option>
+        <option>Germany</option>
+      </select>
+
+      <select id="city">
+        <option>Cairo</option>
+        <option>Paris</option>
+        <option>Berlin</option>
+      </select>
+
+      <input type="number" placeholder="Year" value="2026">
+    </div>
+  </section>
+
+  <section id="holidays" class="view">
+    <h2>🎉 Holidays</h2>
+    <div class="card">
+      New Year - Jan 1
+      <button onclick="savePlan('New Year Holiday')">Save</button>
+    </div>
+  </section>
+
+  <section id="events" class="view">
+    <h2>🎵 Events</h2>
+    <div class="card">
+      Music Festival
+      <button onclick="savePlan('Music Festival')">Save</button>
+    </div>
+  </section>
+
+  <section id="weather" class="view">
+    <h2>☀️ Weather</h2>
+    <div class="card">
+      25°C - Sunny
+    </div>
+  </section>
+
+  <section id="plans" class="view">
+    <h2>📌 My Plans</h2>
+    <ul id="plansList"></ul>
+  </section>
+
+  <section id="currency" class="view">
+    <h2>💱 Currency Converter</h2>
+    <div class="card">
+      <input id="amount" type="number" placeholder="Amount">
+      <select id="from">
+        <option>USD</option>
+        <option>EUR</option>
+        <option>EGP</option>
+      </select>
+      <select id="to">
+        <option>EGP</option>
+        <option>USD</option>
+        <option>EUR</option>
+      </select>
+      <button onclick="convert()">Convert</button>
+      <p id="result"></p>
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
